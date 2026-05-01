@@ -1,0 +1,102 @@
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ff69b4, #ffb6c1);
+  color: #ffffff;
+}
+
+main {
+  padding-top: 1.5rem;
+  padding-bottom: 2rem;
+}
+
+.hero-banner {
+  background: linear-gradient(180deg, rgba(255, 105, 180, 0.9), rgba(255, 182, 193, 0.9)), url('https://images.unsplash.com/photo-1517604931442-7c1fadd0d070?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  border-radius: 1rem;
+}
+
+.hero-banner .display-6 {
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.42);
+}
+
+.movie-cover {
+  object-fit: cover;
+  height: 250px;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.movie-cover:hover {
+  transform: scale(1.05);
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 105, 180, 0.5);
+  color: #fff;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  border-color: #ff69b4;
+  box-shadow: 0 0 20px rgba(255, 105, 180, 0.5);
+}
+
+.card-title {
+  color: #fff;
+}
+
+.text-muted {
+  color: #ffb6c1 !important;
+}
+
+.btn-outline-primary {
+  border-color: #ff1493;
+  color: #ff1493;
+}
+
+.btn-outline-primary:hover {
+  background: #ff1493;
+  color: #fff;
+}
+
+.btn-outline-secondary {
+  border-color: #ffb6c1;
+  color: #ffb6c1;
+}
+
+.btn-outline-danger {
+  border-color: #ff4757;
+  color: #ff4757;
+}
+
+.alert-secondary {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border-color: rgba(255, 105, 180, 0.5);
+}
+
+.movie-popup {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.95);
+  color: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  z-index: 1000;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+  display: none;
+  overflow: auto;
+}
+
+.movie-popup.show {
+  display: block;
+}
+
+.movie-popup h6 {
+  margin-top: 0;
+}
+
